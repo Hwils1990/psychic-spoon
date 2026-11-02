@@ -1,0 +1,8 @@
+{
+  "name": "Psychic Spoon Real Estate",
+  "description": "Premier real estate portal and intuitive property matchmaker for Holly Wilsey, REALTOR® with The Sweda Group serving Lorain County and Greater Cleveland, Ohio.",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

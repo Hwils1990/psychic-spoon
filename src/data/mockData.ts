@@ -1,0 +1,320 @@
+import { Property, NeighborhoodInfo } from '../types';
+
+export const PROPERTIES: Property[] = [
+  {
+    id: 'prop-1',
+    title: 'Custom Lakefront Craftsman Estate',
+    address: '32840 Lake Road',
+    city: 'Avon Lake',
+    state: 'OH',
+    zip: '44012',
+    county: 'Lorain',
+    price: 689000,
+    bedrooms: 4,
+    bathrooms: 3.5,
+    sqft: 3450,
+    propertyType: 'Lakefront',
+    yearBuilt: 2018,
+    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1200&q=80'
+    ],
+    description: 'Breathtaking modern coastal retreat situated moments from Lake Erie shorelines. Featuring custom quartz kitchen island, soaring 10-foot ceilings, main-floor primary suite, and an expansive covered patio overlooking landscaped perennial gardens.',
+    features: ['Lake Erie Views', 'Finished Lower Level', 'Chef Quartz Kitchen', 'Covered Porch', 'Smart Home System', 'Oversized 3-Car Garage'],
+    mlsNumber: 'MLS-4482910',
+    status: 'Active',
+    garage: 3,
+    lotSize: '0.48 acres',
+    hoaFee: 35,
+    annualTax: 8420,
+    vibeScore: { lakeLife: 95, familyFriendly: 90, walkability: 70, quietSanctuary: 90 }
+  },
+  {
+    id: 'prop-2',
+    title: 'Charming Historic Amherst Craftsman',
+    address: '472 S Main Street',
+    city: 'Amherst',
+    state: 'OH',
+    zip: '44001',
+    county: 'Lorain',
+    price: 335000,
+    bedrooms: 3,
+    bathrooms: 2,
+    sqft: 2150,
+    propertyType: 'Single Family',
+    yearBuilt: 1928,
+    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80'
+    ],
+    description: 'Immaculately restored 1920s classic in historic Amherst! Features original restored oak hardwood floors, sandstone fireplace, renovated kitchen with farmhouse sink and butcher block island, plus a private fenced backyard with stone firepit.',
+    features: ['Original Sandstone Fireplace', 'Restored Hardwood Floors', 'Updated Electrical & Roof', 'Fenced Backyard', 'Walk to Downtown Amherst', 'Detached 2-Car Garage'],
+    mlsNumber: 'MLS-4481023',
+    status: 'Just Listed',
+    garage: 2,
+    lotSize: '0.31 acres',
+    hoaFee: 0,
+    annualTax: 4120,
+    vibeScore: { lakeLife: 40, familyFriendly: 88, walkability: 85, quietSanctuary: 80 }
+  },
+  {
+    id: 'prop-3',
+    title: 'Modern Luxury Colonial in Red Tail Community',
+    address: '36412 Eagle Pointe',
+    city: 'Avon',
+    state: 'OH',
+    zip: '44011',
+    county: 'Lorain',
+    price: 549000,
+    bedrooms: 4,
+    bathrooms: 3.5,
+    sqft: 3100,
+    propertyType: 'Single Family',
+    yearBuilt: 2021,
+    imageUrl: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=80'
+    ],
+    description: 'Turn-key contemporary luxury in prestigious Avon! Sun-drenched open concept floorplan, gourmet gas range kitchen with walk-in pantry, home office with french doors, and a luxury owner suite with dual walk-in closets and freestanding soaking tub.',
+    features: ['Avon Blue Ribbon Schools', 'Open Concept Layout', 'Main Floor Office', 'Resort Style Bath', 'Trex Deck Patio', 'Full Basement Rough-in'],
+    mlsNumber: 'MLS-4483789',
+    status: 'Active',
+    garage: 2,
+    lotSize: '0.35 acres',
+    hoaFee: 55,
+    annualTax: 7200,
+    vibeScore: { lakeLife: 50, familyFriendly: 98, walkability: 60, quietSanctuary: 85 }
+  },
+  {
+    id: 'prop-4',
+    title: 'Waterfront Sunset Bungalow Near Lakeview Beach',
+    address: '1410 W Erie Avenue',
+    city: 'Lorain',
+    state: 'OH',
+    zip: '44052',
+    county: 'Lorain',
+    price: 265000,
+    bedrooms: 3,
+    bathrooms: 2,
+    sqft: 1820,
+    propertyType: 'Lakefront',
+    yearBuilt: 1954,
+    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'
+    ],
+    description: 'Charming coastal living across from Lakeview Park! Take evening walks down to the Rose Gardens, watch stunning summer sunsets, and enjoy a completely remodeled kitchen with stainless appliances, new luxury vinyl plank flooring, and sunroom.',
+    features: ['Direct Lakeview Park Access', 'Enclosed 4-Season Sunroom', 'New Roof (2023)', 'Fenced Yard', 'Great Investment Potential'],
+    mlsNumber: 'MLS-4479124',
+    status: 'Pending',
+    garage: 1,
+    lotSize: '0.22 acres',
+    hoaFee: 0,
+    annualTax: 3100,
+    vibeScore: { lakeLife: 92, familyFriendly: 75, walkability: 80, quietSanctuary: 82 }
+  },
+  {
+    id: 'prop-5',
+    title: 'Executive Suburban Residence near Crocker Park',
+    address: '28915 Center Ridge Road',
+    city: 'Westlake',
+    state: 'OH',
+    zip: '44145',
+    county: 'Cuyahoga',
+    price: 615000,
+    bedrooms: 4,
+    bathrooms: 4,
+    sqft: 3600,
+    propertyType: 'Single Family',
+    yearBuilt: 2016,
+    imageUrl: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80'
+    ],
+    description: 'Stately Westlake home boasting custom millwork, formal dining, grand two-story family room with gas fireplace, and a fully finished entertainer basement with wet bar and home theater setup. Minutes to shopping and dining at Crocker Park.',
+    features: ['Finished Lower Level with Bar', 'Two-Story Great Room', 'Minutes to Crocker Park', 'Fenced Backyard with Paver Patio', 'Irrigation System'],
+    mlsNumber: 'MLS-4485501',
+    status: 'Active',
+    garage: 3,
+    lotSize: '0.40 acres',
+    hoaFee: 40,
+    annualTax: 9150,
+    vibeScore: { lakeLife: 60, familyFriendly: 95, walkability: 75, quietSanctuary: 85 }
+  },
+  {
+    id: 'prop-6',
+    title: 'Historic Lakewood Renovated Colonial',
+    address: '1540 Marlowe Avenue',
+    city: 'Lakewood',
+    state: 'OH',
+    zip: '44107',
+    county: 'Cuyahoga',
+    price: 395000,
+    bedrooms: 3,
+    bathrooms: 2.5,
+    sqft: 2200,
+    propertyType: 'Single Family',
+    yearBuilt: 1919,
+    imageUrl: 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'
+    ],
+    description: 'The epitome of Lakewood charm! Walking distance to Detroit Avenue restaurants, coffee roasters, and Lakewood Park. Generous front porch, updated kitchen with marble herringbone backsplash, second-floor laundry, and private backyard deck.',
+    features: ['Iconic Front Porch', 'Second Floor Laundry', 'Updated Master Suite', 'Walkable to Dining', 'New HVAC & Central Air'],
+    mlsNumber: 'MLS-4480992',
+    status: 'Active',
+    garage: 2,
+    lotSize: '0.18 acres',
+    hoaFee: 0,
+    annualTax: 5800,
+    vibeScore: { lakeLife: 75, familyFriendly: 82, walkability: 96, quietSanctuary: 65 }
+  },
+  {
+    id: 'prop-7',
+    title: 'Spacious Midview Family Haven with Acreage',
+    address: '10920 Durkee Road',
+    city: 'Elyria',
+    state: 'OH',
+    zip: '44035',
+    county: 'Lorain',
+    price: 349900,
+    bedrooms: 4,
+    bathrooms: 2.5,
+    sqft: 2550,
+    propertyType: 'Ranch',
+    yearBuilt: 1999,
+    imageUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80'
+    ],
+    description: 'Spread out with peace and privacy on 1.4 wooded acres in the Midview school district. One-floor living ranch layout, expansive kitchen with breakfast nook, deck overlooking private woods, and outbuilding with electric for workshops or storage.',
+    features: ['1.4 Acres Private Lot', 'One-Floor Living', 'Heated Workshop/Outbuilding', 'Wood Burning Stove', 'Midview Local Schools'],
+    mlsNumber: 'MLS-4478812',
+    status: 'Active',
+    garage: 2,
+    lotSize: '1.40 acres',
+    hoaFee: 0,
+    annualTax: 4400,
+    vibeScore: { lakeLife: 35, familyFriendly: 92, walkability: 30, quietSanctuary: 96 }
+  },
+  {
+    id: 'prop-8',
+    title: 'Historic Vermilion Harbor Victorian Cottage',
+    address: '5616 Ohio Street',
+    city: 'Vermilion',
+    state: 'OH',
+    zip: '44089',
+    county: 'Lorain',
+    price: 379000,
+    bedrooms: 3,
+    bathrooms: 2,
+    sqft: 1980,
+    propertyType: 'Townhouse',
+    yearBuilt: 1905,
+    imageUrl: 'https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80'
+    ],
+    description: 'Experience "A Small Town on a Great Lake"! Nestled in Harbour Town 1837 historic district, walk to boat marinas, sandy beach, and quaint waterfront cafes. Features wrap-around porch, stained glass accents, and renovated master bath.',
+    features: ['Harbour Town Walkability', 'Steps to Lake Erie Marina', 'Wrap-around Veranda', 'Character Moldings', 'Turnkey Vacation or Primary Home'],
+    mlsNumber: 'MLS-4484120',
+    status: 'Active',
+    garage: 1,
+    lotSize: '0.24 acres',
+    hoaFee: 0,
+    annualTax: 4250,
+    vibeScore: { lakeLife: 98, familyFriendly: 80, walkability: 90, quietSanctuary: 88 }
+  }
+];
+
+export const NEIGHBORHOODS: NeighborhoodInfo[] = [
+  {
+    id: 'avon-lake',
+    name: 'Avon Lake',
+    county: 'Lorain County',
+    tagline: 'Premier Lake Erie Coastal Living',
+    medianPrice: 425000,
+    highlights: ['Miller Road Park & Pier', 'Top-rated Avon Lake High School', 'Scenic Lake Road Corridor', 'Active boating & sailing community'],
+    lifestyle: 'Tranquil coastal vibes with quick 25-minute access to downtown Cleveland via I-90.',
+    imageUrl: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 'amherst',
+    name: 'Amherst',
+    county: 'Lorain County',
+    tagline: 'The Sandstone Center of the World',
+    medianPrice: 285000,
+    highlights: ['Historic Main Street Boutiques', 'Beaver Creek Reservation', 'Community parades & farmers markets', 'Renowned Steele High School'],
+    lifestyle: 'Friendly small-town warmth with historic architecture, tree-lined streets, and strong community spirit.',
+    imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 'avon',
+    name: 'Avon',
+    county: 'Lorain County',
+    tagline: 'Thriving Suburban Community & Excellence',
+    medianPrice: 440000,
+    highlights: ['Top 5 Ranked Ohio Public Schools', 'French Creek Heritage District', 'Avon Commons & Crushers Baseball', 'New luxury master-planned neighborhoods'],
+    lifestyle: 'High quality of life, flourishing youth athletics, and exceptional modern amenities.',
+    imageUrl: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 'lorain',
+    name: 'Lorain',
+    county: 'Lorain County',
+    tagline: 'The International City on Lake Erie',
+    medianPrice: 165000,
+    highlights: ['Lakeview Park Rose Gardens & Beach', 'Historic Lorain Lighthouse & Port', 'Black River Landing concert venue', 'Affordable lakeside value'],
+    lifestyle: 'Rich cultural heritage, unmatched value on the water, and exciting waterfront revitalization.',
+    imageUrl: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 'westlake',
+    name: 'Westlake',
+    county: 'Cuyahoga County',
+    tagline: 'Sophisticated West Shore Haven',
+    medianPrice: 460000,
+    highlights: ['Crocker Park premier outdoor shopping', 'Clague Park & Recreation Center', 'Executive estates & corporate hubs', 'Easy access to Hopkins Airport'],
+    lifestyle: 'Upscale dining, elite school district, and metropolitan conveniences in a verdant setting.',
+    imageUrl: 'https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=800&q=80'
+  },
+  {
+    id: 'lakewood',
+    name: 'Lakewood',
+    county: 'Cuyahoga County',
+    tagline: 'Walkable, Vibrant & Cultured',
+    medianPrice: 340000,
+    highlights: ['Lakewood Park & Solstice Steps', 'Exceptional independent food scene', 'Historic front-porch neighborhoods', '10-minute commute to downtown Cleveland'],
+    lifestyle: 'Walkable urban energy with lakeside serenity, dog-friendly parks, and vibrant local arts.',
+    imageUrl: 'https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=80'
+  }
+];
+
+export const TESTIMONIALS = [
+  {
+    quote: "Holly Wilsey was an absolute godsend when we were moving to Lorain County! She knew every neighborhood from Amherst to Avon Lake, guided us through multiple offers, and got our dream home under contract below asking. Her dedication with The Sweda Group is second to none.",
+    author: "Dave & Rachel M.",
+    location: "Avon Lake, OH",
+    rating: 5
+  },
+  {
+    quote: "Selling our home in Amherst after 22 years felt overwhelming until Holly stepped in. Her market valuation was spot on, the professional staging advice was invaluable, and we had 4 solid offers within 72 hours. Holly's communication is unmatched!",
+    author: "Karen T.",
+    location: "Amherst, OH",
+    rating: 5
+  },
+  {
+    quote: "As first-time home buyers, we had a million questions. Holly patiently answered every text, took us through open houses with an eagle eye for foundation and mechanical details, and made closing seamless. Couldn't recommend her more!",
+    author: "Marcus & Alyssa B.",
+    location: "Westlake, OH",
+    rating: 5
+  }
+];
