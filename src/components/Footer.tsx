@@ -17,10 +17,10 @@ export const Footer: React.FC<FooterProps> = ({ onSelectTab }) => {
               <div className="w-8 h-8 rounded-lg bg-indigo-700 flex items-center justify-center text-white">
                 <Home className="w-4 h-4 text-amber-300" />
               </div>
-              <span className="font-serif text-lg font-bold text-white">Psychic Spoon</span>
+              <span className="font-serif text-lg font-bold text-white">Home With Holly</span>
             </div>
             <p className="text-slate-400 leading-relaxed">
-              Premier real estate representation across Lorain County, Cuyahoga County, and the greater Cleveland Lake Erie shoreline.
+              Lorain County Real Estate Sanctuary • Premier real estate representation across Lorain County, Cuyahoga County, and the greater Cleveland shoreline.
             </p>
             <p className="text-slate-300 font-semibold">
               {AGENT_INFO.name}, {AGENT_INFO.title} • {AGENT_INFO.brokerage}

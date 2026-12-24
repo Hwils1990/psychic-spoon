@@ -81,7 +81,7 @@ export const Header: React.FC<HeaderProps> = ({
             onClick={() => handleNavClick('properties')}
             className="flex items-center gap-3 cursor-pointer group select-none"
           >
-            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-indigo-700 via-indigo-800 to-slate-900 flex items-center justify-center text-white shadow-md shadow-indigo-900/20 group-hover:scale-105 transition-transform">
+            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-indigo-700 via-indigo-800 to-slate-900 flex items-center justify-center text-white shadow-md shadow-indigo-900/20 group-hover:scale-105 transition-transform shrink-0">
               <div className="relative">
                 <Home className="w-6 h-6 text-amber-300" />
                 <Sparkles className="w-3 h-3 text-white absolute -top-1 -right-1" />
@@ -89,15 +89,12 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="font-serif text-2xl font-bold tracking-tight text-slate-900 group-hover:text-indigo-900 transition-colors">
-                  Psychic Spoon
-                </span>
-                <span className="px-2 py-0.5 text-[10px] uppercase font-bold tracking-widest bg-amber-100 text-amber-800 rounded-full border border-amber-300/60">
-                  Real Estate
+                <span className="font-serif text-base sm:text-lg lg:text-xl font-bold tracking-tight text-slate-900 group-hover:text-indigo-900 transition-colors">
+                  Home With Holly | Lorain County Real Estate Sanctuary
                 </span>
               </div>
               <p className="text-xs text-slate-500 font-medium">
-                Holly Wilsey • The Sweda Group
+                {AGENT_INFO.name}, {AGENT_INFO.title} • {AGENT_INFO.brokerage}
               </p>
             </div>
           </div>
